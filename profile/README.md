@@ -6,7 +6,7 @@
 
 ### Empowering technology solutions
 
-DESNEA is a software and technology company based in northeastern Argentina, more than 20 years of industry experience. We design and deliver digital solutions aligned with each client's business objectives, combining technical expertise, modern technologies, and a strong commitment to quality.
+DESNEA is a software and technology company based in northeastern Argentina, with more than 18 years of industry experience. We design and deliver digital solutions aligned with each client's business objectives, combining technical expertise, modern technologies, and a strong commitment to quality.
 
 ## What we do
 
